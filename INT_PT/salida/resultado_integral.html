@@ -1,0 +1,84 @@
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Calculadora de Cálculo 2 - FES Acatlán</title>
+        <script>
+            window.MathJax = {
+                tex: {
+                    inlineMath: [['$', '$']],
+                    displayMath: [['$$', '$$']]
+                }
+            };
+        </script>
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <style>
+            :root {
+                --azul-unam: #003c71;
+                --oro-unam: #86724c;
+                --gris-fondo: #f4f4f4;
+            }
+            body { font-family: 'Times New Roman', serif; margin: 0; background-color: var(--gris-fondo); color: #333; }
+            .encabezado-institucional { background: var(--azul-unam); color: white; padding: 20px; text-align: center; border-bottom: 4px solid var(--oro-unam); }
+            .contenedor { max-width: 900px; margin: 30px auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+            
+            .seccion-operacion { background: #eef5ff; border: 2px solid var(--azul-unam); padding: 20px; border-radius: 8px; margin-bottom: 30px; text-align: center; }
+            .titulo-operacion { font-weight: bold; color: var(--azul-unam); font-size: 1.2em; margin-bottom: 10px; text-transform: uppercase; }
+            
+            .paso { margin-bottom: 30px; border-left: 5px solid var(--oro-unam); padding-left: 20px; }
+            .ley { font-style: italic; color: #555; display: block; margin-bottom: 10px; background: #fafafa; padding: 10px; border-radius: 5px; border: 1px inset #eee; }
+            .formula { font-size: 1.4em; padding: 15px; text-align: center; }
+            
+            .resultado-final { border-top: 3px double var(--azul-unam); margin-top: 40px; padding-top: 20px; text-align: center; font-size: 1.6em; color: var(--azul-unam); }
+            footer { text-align: center; font-size: 0.8em; margin-top: 50px; color: #999; padding-bottom: 20px; }
+        </style>
+    </head>
+    <body>
+        <div class="encabezado-institucional">
+            <div style="font-size: 1.5em; font-weight: bold;">UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO</div>
+            <div>Facultad de Estudios Superiores Acatlán</div>
+        </div>
+
+        <div class="contenedor">
+            <div class="seccion-operacion">
+                <div class="titulo-operacion">Función / Operación a integrar:</div>
+                <div class="formula">
+                    $$\int q \, dG$$
+                </div>
+            </div>
+
+            <div class="paso">
+                <span class="ley"><strong>Justificación Teórica:</strong> Se identifican los componentes según la jerarquía de funciones.</span>
+                <div class="formula">
+                    $$f(G) = 1$$
+                    $$g'(G) = q$$
+                </div>
+            </div>
+
+            <div class="paso">
+                <span class="ley"><strong>Base Legal (TFC):</strong> Teorema Fundamental del Cálculo (Parte 2): Sea f una función integrable para la cual existe F primitiva de f, entonces la integral de a a b es F(b) - F(a). Esto nos permite asegurar que existe g(x) a partir de g'(x).</span>
+                <div class="formula">
+                    $$f'(G) = 0$$
+                    $$g(G) = G q$$
+                </div>
+            </div>
+
+            <div class="paso">
+                <span class="ley"><strong>Aplicación del Teorema de Partes:</strong> Teorema de Integración por Partes: Sean f, g funciones tales que f' y g' son integrables, entonces: integral f * g' = f * g - integral f' * g.</span>
+                <div class="formula">
+                    $$[f \cdot g] - \int f' \cdot g \, dG$$
+                </div>
+            </div>
+
+            <div class="resultado-final">
+                <strong>Resultado Justificado:</strong>
+                <div class="formula">
+                    $$G q + C$$
+                </div>
+            </div>
+        </div>
+
+    </body>
+    </html>
+    
